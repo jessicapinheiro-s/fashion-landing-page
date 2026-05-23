@@ -1,7 +1,7 @@
-import Link from "next/link"
 import Header from "../components/Header"
 
-const archiveItems = [
+export default function ArchivePage() {
+    const archiveItems = [
     {
         title: "Obsidian Dreams",
         year: "2026",
@@ -27,12 +27,10 @@ const archiveItems = [
             "https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=1400&auto=format&fit=crop",
     },
 ]
-
-export default function ArchivePage() {
     return (
         <main className="min-h-screen bg-black text-white overflow-hidden">
             <Header/>
-            <section className="max-w-11/12 mx-auto space-y-16 px-8 md:px-0wvq py-0 space-y-20">
+            <section className="w-full md:max-w-11/12 mx-auto space-y-16 px-8 md:px-16 py-10 ">
 
                 <div className=" space-y-6">
 
@@ -62,7 +60,7 @@ export default function ArchivePage() {
                             className="group relative overflow-hidden rounded-[2.5rem] border border-white/10 bg-zinc-900"
                         >
 
-                            <div className="h-[42rem] overflow-hidden">
+                            <div className="h-168 overflow-hidden">
 
                                 <img
                                     src={item.image}
@@ -71,7 +69,7 @@ export default function ArchivePage() {
                                 />
                             </div>
 
-                            <div className="absolute inset-0 bg-gradient-to-t from-black via-black/10 to-transparent" />
+                            <div className="absolute inset-0 bg-linear-to-t from-black via-black/10 to-transparent" />
 
                             <div className="absolute bottom-0 left-0 right-0 p-10">
 

@@ -1,10 +1,12 @@
+import { Mail } from "lucide-react"
 import Header from "../components/Header"
+import { FaInstagram } from "react-icons/fa";
 
 export default function ContactPage() {
     return (
         <main className="min-h-screen bg-black text-white overflow-hidden">
-            <Header/>
-            <section className="max-w-11/12 mx-auto space-y-16 px-8 md:px-0 py-0 grid lg:grid-cols-2 gap-20 items-center">
+            <Header />
+            <section className="w-full md:max-w-11/12 mx-auto md:space-y-16 px-8 md:px-16 py-10 grid lg:grid-cols-2 gap-10 md:gap-20 items-center">
                 <div className="space-y-8">
                     <p className="uppercase tracking-[0.4em] text-zinc-500 text-xs">
                         Contact
@@ -28,24 +30,33 @@ export default function ContactPage() {
                     <div className="space-y-4 text-zinc-300">
 
                         <div>
+
                             <p className="uppercase tracking-[0.3em] text-xs text-zinc-500 mb-2">
                                 Email
                             </p>
 
-                            <p>contact@ateliernoir.com</p>
+                            <span className="flex flex-row items-start justify-start gap-1">
+                                <Mail size={20} />
+                                <p><a href="mailto:contato@gmail.com">contact@ateliernoir.com</a></p>
+                            </span>
+
                         </div>
 
                         <div>
                             <p className="uppercase tracking-[0.3em] text-xs text-zinc-500 mb-2">
                                 Instagram
                             </p>
-
-                            <p>@ateliernoir</p>
+                            <span className="flex flex-row items-start justify-start gap-1">
+                                <FaInstagram className="text-xl"/>
+                                <p>
+                                   <a href="https://www.instagram.com/" >ateliernoir</a>
+                                </p>
+                            </span>
                         </div>
                     </div>
                 </div>
 
-                <div className="border border-white/10 rounded-[2rem] p-10 bg-white/[0.03] backdrop-blur-2xl">
+                <div className="border border-white/10 rounded-4xl p-10 bg-white/3 backdrop-blur-2xl">
 
                     <form className="space-y-6">
 

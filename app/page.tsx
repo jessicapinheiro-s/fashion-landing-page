@@ -14,8 +14,8 @@ export default function Home() {
       <Header />
 
       {/* Hero */}
-      <div className="max-w-11/12 mx-auto space-y-16 px-8 md:px-0 py-0">
-        <section className="relative z-10 grid lg:grid-cols-2 min-h-[90vh] items-center px-8 md:px-16 py-20 gap-16">
+      <div className="md:max-w-11/12 w-full mx-auto space-y-16 px-8 md:px-0 py-0">
+        <section className="relative z-10 grid lg:grid-cols-2 min-h-[90vh] items-center px-0 md:px-16 md:py-16 py-10 gap-16">
           <div className="space-y-10 max-w-2xl">
             <div className="inline-flex items-center gap-3 border border-white/10 rounded-full px-5 py-2 text-xs uppercase tracking-[0.3em] text-zinc-400 bg-white/5 backdrop-blur-xl">
               New Season — 2026
@@ -49,7 +49,7 @@ export default function Home() {
 
           {/* Hero Visual */}
           <div className="relative flex justify-center lg:justify-end">
-            <div className="relative w-[22rem] md:w-[32rem] h-[34rem] md:h-[46rem] rounded-[3rem] overflow-hidden border border-white/10 bg-zinc-900 shadow-2xl">
+            <div className="relative w-full md:w-[32rem] h-[34rem] md:h-[46rem] rounded-[3rem] overflow-hidden border border-white/10 bg-zinc-900 shadow-2xl">
               <img
                 src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=1400&auto=format&fit=crop"
                 alt="Fashion model"
@@ -75,7 +75,7 @@ export default function Home() {
         </section>
 
         {/* Featured Cards */}
-        <section className="relative z-10 px-8 md:px-16 pb-28">
+        <section className="relative z-10 px-0 md:px-16 md:pb-28">
           <div className="grid md:grid-cols-3 gap-8">
             {[
               {
@@ -121,7 +121,7 @@ export default function Home() {
         </section>
 
         {/* Quote Section */}
-        <section className="relative z-10 px-8 md:px-16 py-28 border-y border-white/10 bg-white/[0.02] backdrop-blur-xl">
+        <section className="relative z-10 px-0 md:px-16 py-28 border-y border-white/10 bg-white/2 backdrop-blur-xl">
           <div className="max-w-5xl mx-auto text-center space-y-10">
             <p className="uppercase tracking-[0.4em] text-zinc-500 text-xs">
               Manifesto
@@ -141,7 +141,7 @@ export default function Home() {
 
       </div>
       {/* Footer */}
-      <footer className="relative z-10 px-8 md:px-16 py-10 flex flex-col md:flex-row gap-6 items-center justify-between text-zinc-500 text-sm uppercase tracking-[0.2em]">
+      <footer className="relative z-10 px-0 md:px-16 py-10 flex flex-col md:flex-row gap-6 items-center justify-between text-zinc-500 text-sm uppercase tracking-[0.2em]">
         <p>© 2026 Atelier Noir</p>
 
         <div className="flex gap-6">

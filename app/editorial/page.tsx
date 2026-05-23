@@ -19,7 +19,7 @@ export default function EditorialPage () {
     return (
         <div className="min-h-screen bg-zinc-950 text-white ">
             <Header />
-            <div className="max-w-11/12 mx-auto space-y-20 px-8 md:px-16 py-16">
+            <div className="w-full md:max-w-11/12 mx-auto space-y-20 px-8 md:px-16 py-10">
                 <div className="flex flex-col lg:flex-row justify-between gap-10">
                     <div className="space-y-5 max-w-3xl">
                         <p className="uppercase tracking-[0.4em] text-zinc-500 text-xs">
